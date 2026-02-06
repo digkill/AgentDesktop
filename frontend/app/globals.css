@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  background-image: radial-gradient(circle at top right, rgba(37, 99, 235, 0.15), transparent 45%),
+    radial-gradient(circle at 10% 80%, rgba(14, 116, 144, 0.12), transparent 35%);
+  min-height: 100vh;
+}

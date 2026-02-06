@@ -1,0 +1,44 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Backend runtime artifacts
+*.log
+*.sqlite
+*.db
+backend/*.db
+backend/agent_wrapper.db
+
+# Node / Next
+node_modules/
+.next/
+out/
+dist/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Docker / local volumes
+mysql_data/
